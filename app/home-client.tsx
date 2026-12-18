@@ -48,7 +48,7 @@ export default function HomeClient({
         />
 
         {/* Black Overlay */}
-        <div className='absolute inset-0 bg-black/40 z-0'></div>
+        <div className='absolute inset-0 bg-gradient-to-b from-black/50 via-black/60 to-black/70 z-0'></div>
 
         {/* Content - positioned on the top left, centered on mobile */}
         <div className='relative z-20 w-full h-full flex items-start justify-center md:justify-start pt-10 sm:pt-16 md:pt-20 lg:pt-10'>
@@ -78,7 +78,7 @@ export default function HomeClient({
 
               {/* Service times, address, and next step - visible in the
                   first screen so visitors do not have to hunt for them */}
-              <div className='mt-10 flex flex-col items-center md:items-start gap-3 text-center md:text-left w-full max-w-sm md:max-w-none'>
+              <div className='mt-6 flex flex-col items-center md:items-start gap-3 text-center md:text-left w-full max-w-sm md:max-w-none [text-shadow:0_2px_12px_rgba(0,0,0,0.9)]'>
                 <p className='text-2xl sm:text-3xl md:text-4xl font-bold leading-tight'>
                   Sundays
                   <br className='sm:hidden' /> 9:30 AM &amp; 11:30 AM
