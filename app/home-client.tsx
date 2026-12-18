@@ -67,7 +67,7 @@ export default function HomeClient({
                 <p className='font-semibold leading-normal'>
                   Greek word for workmanship or masterpiece
                 </p>
-                <div className='mt-1.5 space-y-0.5 leading-normal hidden sm:block'>
+                <div className='mt-1.5 space-y-0.5 leading-normal'>
                   <p className='leading-normal'>I. that which has been made</p>
                   <p className='leading-normal'>II. a work</p>
                   <p className='md:ml-4 leading-normal'>
