@@ -4,6 +4,7 @@
 
 import Image from 'next/image';
 import { useState } from 'react';
+import { CoreValue } from './common/types/models';
 
 const GALLERY_IMAGES: string[] = [
   '/imgs/gallery-1.webp',
@@ -16,12 +17,13 @@ const GALLERY_IMAGES: string[] = [
 const DEFAULT_HERO_IMAGE = '/imgs/home-banner.jpg';
 
 interface HomeClientProps {
-  coreValues?: unknown[];
+  coreValues: CoreValue[];
   heroImageSrc?: string;
   heroImagePosition?: string;
 }
 
 export default function HomeClient({
+  coreValues,
   heroImageSrc,
   heroImagePosition,
 }: HomeClientProps) {
@@ -140,6 +142,52 @@ export default function HomeClient({
             </div>
           </div>
         </div>
+      {/* Core Values Section */}
+      <div className='flex flex-col w-full bg-background'>
+        <div className='flex flex-col lg:flex-row gap-8 md:gap-12 lg:gap-16 xl:gap-20 pt-4 sm:pt-6 md:pt-8 lg:pt-12 pb-4 sm:pb-6 md:pb-8 lg:pb-10 px-8 sm:px-12 md:px-16 lg:px-20'>
+          <div className='flex flex-col lg:w-[40%] min-w-0 gap-8 items-center md:items-center lg:items-start'>
+            <div className='flex flex-col w-fit max-w-full'>
+              <div className='flex flex-col text-center md:text-center lg:text-left'>
+                <h2 className='text-5xl sm:text-6xl md:text-7xl lg:text-[clamp(3.75rem,8vw,8rem)] font-bold text-primary-black leading-tight underline underline-offset-4'>
+                  OUR
+                </h2>
+                <h2 className='text-5xl sm:text-6xl md:text-7xl lg:text-[clamp(3.75rem,8vw,8rem)] font-bold text-primary-black leading-tight underline  underline-offset-4'>
+                  CORE
+                </h2>
+                <h2 className='text-5xl sm:text-6xl md:text-7xl lg:text-[clamp(3.75rem,8vw,8rem)] font-bold text-primary-black leading-tight underline  underline-offset-4'>
+                  VALUES
+                </h2>
+              </div>
+              <div className='relative w-full aspect-[4/3] overflow-hidden mt-8'>
+                <Image
+                  src='/imgs/core-values.webp'
+                  alt='Poiema Ministries Core Values'
+                  fill
+                  className='object-contain'
+                  sizes='(max-width: 1023px) 100vw, 40vw'
+                  loading='lazy'
+                  quality={90}
+                />
+              </div>
+            </div>
+          </div>
+
+          <div className='flex flex-col lg:w-[60%] gap-8 sm:gap-10 md:gap-12'>
+            <div className='w-full border-t border-primary-black mt-10'></div>
+            {coreValues.map((value: CoreValue & { _id?: string }) => (
+              <div key={value._id} className='flex flex-col gap-3'>
+                <h3 className='text-xl sm:text-2xl md:text-3xl font-bold text-primary-black text-center md:text-left'>
+                  {value.title}
+                </h3>
+                <p className='text-sm sm:text-base md:text-lg text-primary-black leading-relaxed'>
+                  {value.description}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+
     </div>
   );
 }
