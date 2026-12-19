@@ -48,7 +48,7 @@ export default function HomeClient({
         />
 
         {/* Black Overlay */}
-        <div className='absolute inset-0 bg-gradient-to-b from-black/50 via-black/60 to-black/70 z-0'></div>
+        <div className='absolute inset-0 bg-gradient-to-b from-black/30 via-black/35 to-black/45 z-0'></div>
 
         {/* Content - positioned on the top left, centered on mobile */}
         <div className='relative z-20 w-full h-full flex items-start justify-center md:justify-start pt-10 sm:pt-16 md:pt-20 lg:pt-10'>
@@ -59,7 +59,7 @@ export default function HomeClient({
               }`}
             >
               {/* Definition */}
-              <div className='flex flex-col gap-1 text-sm sm:text-base md:text-lg max-w-2xl leading-normal text-center md:text-left'>
+              <div className='flex flex-col gap-2.5 text-sm sm:text-base md:text-lg max-w-2xl leading-normal text-center md:text-left'>
                 <p className='font-semibold text-lg sm:text-xl md:text-2xl leading-normal'>
                   poiema
                 </p>
@@ -67,7 +67,7 @@ export default function HomeClient({
                 <p className='font-semibold leading-normal'>
                   Greek word for workmanship or masterpiece
                 </p>
-                <div className='mt-1.5 space-y-0.5 leading-normal'>
+                <div className='mt-3 space-y-1.5 leading-normal'>
                   <p className='leading-normal'>I. that which has been made</p>
                   <p className='leading-normal'>II. a work</p>
                   <p className='md:ml-4 leading-normal'>
@@ -78,7 +78,7 @@ export default function HomeClient({
 
               {/* Service times, address, and next step - visible in the
                   first screen so visitors do not have to hunt for them */}
-              <div className='mt-6 flex flex-col items-center md:items-start gap-3 text-center md:text-left w-full max-w-sm md:max-w-none [text-shadow:0_2px_12px_rgba(0,0,0,0.9)]'>
+              <div className='mt-12 flex flex-col items-center md:items-start gap-5 text-center md:text-left w-full max-w-sm md:max-w-none [text-shadow:0_2px_12px_rgba(0,0,0,0.9)]'>
                 <p className='text-2xl sm:text-3xl md:text-4xl font-bold leading-tight'>
                   Sundays
                   <br className='sm:hidden' /> 9:30 AM &amp; 11:30 AM
@@ -91,7 +91,7 @@ export default function HomeClient({
                 >
                   45-60 211th Street, Bayside, NY 11361
                 </a>
-                <div className='mt-4 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full sm:w-auto'>
+                <div className='mt-6 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full sm:w-auto'>
                   <Link
                     href='/plan-your-visit'
                     className='block text-center px-6 py-3 min-h-[44px] bg-white text-primary-black font-semibold rounded-md text-base sm:text-lg'
