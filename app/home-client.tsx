@@ -78,19 +78,7 @@ export default function HomeClient({
 
               {/* Service times, address, and next step - visible in the
                   first screen so visitors do not have to hunt for them */}
-              <div className='mt-12 flex flex-col items-center md:items-start gap-5 text-center md:text-left w-full max-w-sm md:max-w-none [text-shadow:0_2px_12px_rgba(0,0,0,0.9)]'>
-                <p className='text-2xl sm:text-3xl md:text-4xl font-bold leading-tight'>
-                  Sundays
-                  <br className='sm:hidden' /> 9:30 AM &amp; 11:30 AM
-                </p>
-                <a
-                  href='https://www.google.com/maps/search/?api=1&query=45-60+211th+Street+Bayside+NY+11361'
-                  target='_blank'
-                  rel='noopener noreferrer'
-                  className='text-base sm:text-lg md:text-xl underline underline-offset-4'
-                >
-                  45-60 211th Street, Bayside, NY 11361
-                </a>
+              <div className='mt-16 flex flex-col items-center md:items-start gap-5 text-center md:text-left w-full max-w-sm md:max-w-none [text-shadow:0_2px_12px_rgba(0,0,0,0.9)]'>
                 <div className='mt-6 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full sm:w-auto'>
                   <Link
                     href='/plan-your-visit'
@@ -122,6 +110,17 @@ export default function HomeClient({
           strive to continually awaken and equip disciples of Christ wherever
           we go.
         </p>
+        <p className='mt-8 text-xl sm:text-2xl font-bold text-primary-black text-center'>
+          Sundays 9:30 AM &amp; 11:30 AM
+        </p>
+        <a
+          href='https://www.google.com/maps/search/?api=1&query=45-60+211th+Street+Bayside+NY+11361'
+          target='_blank'
+          rel='noopener noreferrer'
+          className='mt-2 text-base sm:text-lg text-primary-black underline underline-offset-4 text-center'
+        >
+          45-60 211th Street, Bayside, NY 11361
+        </a>
       </div>
 
         {/* Images Section - Infinite sliding carousel */}
