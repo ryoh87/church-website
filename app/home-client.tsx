@@ -158,17 +158,6 @@ export default function HomeClient({
                   VALUES
                 </h2>
               </div>
-              <div className='relative w-full aspect-[4/3] overflow-hidden mt-8'>
-                <Image
-                  src='/imgs/core-values.webp'
-                  alt='Poiema Ministries Core Values'
-                  fill
-                  className='object-contain'
-                  sizes='(max-width: 1023px) 100vw, 40vw'
-                  loading='lazy'
-                  quality={90}
-                />
-              </div>
             </div>
           </div>
 
