@@ -27,15 +27,20 @@ function getNavItems(showRetreat: boolean, showBibleStudy: boolean): NavItem[] {
   }
 
   const involvedLinks: NavLink[] = [
+    { title: 'Meet Our Pastor', href: '/pastor' },
+    { title: 'Meet Our Teams', href: '/teams' },
+    { title: 'Core Values', href: '/core-values' },
+    { title: 'Theology', href: '/theology' },
     { title: 'New Members', href: '/new-members' },
     { title: 'Prayer Requests', href: '/prayer-requests' },
     { title: 'Contact Us', href: '/contact-us' },
   ];
 
   if (showBibleStudy) {
-    involvedLinks.splice(1, 0, { title: 'Bible Study', href: '/bible-study' });
+    involvedLinks.splice(5, 0, { title: 'Bible Study', href: '/bible-study' });
   }
 
+  // Simple four-item menu, Grace Church style.
   return [
     {
       name: 'Visit',
@@ -43,22 +48,12 @@ function getNavItems(showRetreat: boolean, showBibleStudy: boolean): NavItem[] {
       hasDropdown: false,
     },
     {
-      name: 'About Us',
-      hasDropdown: true,
-      links: [
-        { title: 'Meet Our Pastor', href: '/pastor' },
-        { title: 'Meet Our Teams', href: '/teams' },
-        { title: 'Core Values', href: '/core-values' },
-        { title: 'Theology', href: '/theology' },
-      ],
-    },
-    {
       name: 'Worship',
       hasDropdown: true,
       links: [
         { title: 'Sermons', href: '/sermons' },
-        { title: 'Online Offering', href: '/offering' },
         { title: 'Bulletins', href: '/bulletins' },
+        { title: 'Online Offering', href: '/offering' },
       ],
     },
     {
