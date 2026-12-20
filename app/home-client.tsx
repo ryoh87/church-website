@@ -68,7 +68,7 @@ export default function HomeClient({
 }: HomeClientProps) {
   return (
     <div className='relative w-full'>
-      {/* Hero - full-screen welcome photo, logo, short definition */}
+      {/* Hero - full-screen welcome photo, short definition */}
       <div className='relative w-full h-[92svh] min-h-[560px] flex items-center justify-center overflow-hidden -mt-[140px] pt-[140px]'>
         <Image
           src={heroImageSrc || DEFAULT_HERO_IMAGE}
@@ -83,15 +83,7 @@ export default function HomeClient({
         <div className='absolute inset-0 bg-gradient-to-b from-black/45 via-black/35 to-black/60 z-0'></div>
 
         <div className='relative z-20 flex flex-col items-center text-center text-white px-6 max-w-2xl'>
-          <Image
-            src='/logo-gold.svg'
-            width={300}
-            height={112}
-            alt='Poiema Ministries'
-            priority
-            className='w-60 sm:w-72 h-auto drop-shadow-lg'
-          />
-          <p className='mt-8 text-base sm:text-lg leading-relaxed [text-shadow:0_1px_8px_rgba(0,0,0,0.6)]'>
+          <p className='text-base sm:text-lg leading-relaxed [text-shadow:0_1px_8px_rgba(0,0,0,0.6)]'>
             <span className='font-semibold'>poiema</span>{' '}
             <span className='italic'>(poy&apos;-eh-mah)</span>
             <br />
