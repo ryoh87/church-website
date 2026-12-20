@@ -9,8 +9,14 @@ describe('HomeClient', () => {
     render(<HomeClient coreValues={[]} />);
 
     expect(screen.getByText('poiema')).toBeInTheDocument();
+    expect(screen.getByText("poy'-eh-mah")).toBeInTheDocument();
     expect(
       screen.getByText('Greek word for workmanship or masterpiece'),
+    ).toBeInTheDocument();
+    expect(screen.getByText(/I\. that which has been made/)).toBeInTheDocument();
+    expect(screen.getByText(/II\. a work/)).toBeInTheDocument();
+    expect(
+      screen.getByText(/A\. of the works of God as a creator/),
     ).toBeInTheDocument();
     expect(
       screen.getByText('Know Jesus and make him known as poiema.'),

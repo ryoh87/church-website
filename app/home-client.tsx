@@ -82,17 +82,29 @@ export default function HomeClient({
         />
         <div className='absolute inset-0 bg-gradient-to-b from-black/45 via-black/35 to-black/60 z-0'></div>
 
-        <div className='relative z-20 flex flex-col items-center text-center text-white px-6 max-w-2xl'>
-          <p className='text-base sm:text-lg leading-relaxed [text-shadow:0_1px_8px_rgba(0,0,0,0.6)]'>
-            <span className='font-semibold'>poiema</span>{' '}
-            <span className='italic'>(poy&apos;-eh-mah)</span>
-            <br />
+        {/* Full definition sits in the sky, above everyone's heads */}
+        <div className='absolute inset-x-0 top-[20%] sm:top-[23%] z-20 flex flex-col items-center text-center text-white px-6'>
+          <p className='text-xl sm:text-2xl font-semibold leading-snug [text-shadow:0_1px_8px_rgba(0,0,0,0.65)]'>
+            poiema
+          </p>
+          <p className='mt-1 text-sm sm:text-base italic leading-snug [text-shadow:0_1px_8px_rgba(0,0,0,0.65)]'>
+            poy&apos;-eh-mah
+          </p>
+          <p className='mt-2 text-sm sm:text-base leading-snug [text-shadow:0_1px_8px_rgba(0,0,0,0.65)]'>
             Greek word for workmanship or masterpiece
           </p>
-          <p className='mt-4 text-lg sm:text-xl font-semibold leading-relaxed [text-shadow:0_1px_8px_rgba(0,0,0,0.6)]'>
-            Know Jesus and make him known as poiema.
+          <p className='mt-2 text-sm sm:text-base leading-relaxed [text-shadow:0_1px_8px_rgba(0,0,0,0.65)]'>
+            I. that which has been made
+            <br />
+            II. a work
+            <br />
+            A. of the works of God as a creator
           </p>
         </div>
+
+        <p className='absolute inset-x-0 bottom-8 sm:bottom-10 z-20 px-6 text-center text-lg sm:text-xl font-semibold leading-relaxed text-white [text-shadow:0_1px_8px_rgba(0,0,0,0.65)]'>
+          Know Jesus and make him known as poiema.
+        </p>
       </div>
 
       {/* Mission / Welcome - one headline, one short paragraph */}
