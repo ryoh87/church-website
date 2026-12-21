@@ -80,7 +80,7 @@ export default function HomeClient({
           quality={85}
           sizes='100vw'
         />
-        <div className='absolute inset-0 bg-gradient-to-b from-black/45 via-black/35 to-black/60 z-0'></div>
+        <div className='absolute inset-0 bg-black/40 z-0'></div>
 
         {/* Full definition sits in the sky, above everyone's heads */}
         <div className='absolute inset-x-0 top-[20%] sm:top-[23%] z-20 flex flex-col items-center text-center text-white px-6'>
@@ -108,31 +108,34 @@ export default function HomeClient({
       </div>
 
       {/* Mission / Welcome - one headline, one short paragraph */}
-      <section className='flex flex-col items-center w-full bg-background px-6 py-14 sm:py-20'>
-        <h2 className='text-3xl sm:text-4xl md:text-5xl font-bold text-primary-black text-center leading-tight max-w-3xl'>
+      <section className='w-full bg-background px-6 py-14 sm:py-20'>
+        <div className='max-w-5xl mx-auto'>
+        <h2 className='text-3xl sm:text-4xl md:text-5xl font-semibold tracking-tight text-primary-black leading-tight max-w-3xl'>
           Welcome to Poiema Ministries
         </h2>
-        <p className='mt-6 text-base sm:text-lg text-primary-black/85 leading-relaxed text-center max-w-2xl'>
+        <p className='mt-6 text-base sm:text-lg text-primary-black/85 leading-relaxed max-w-2xl'>
           We&apos;re all about loving God wholeheartedly and serving everyone
           as Jesus came to serve us. We trust Jesus without compromise and
           strive to continually awaken and equip disciples of Christ wherever
           we go.
         </p>
+        </div>
       </section>
 
       {/* Core Values - icon cards, one short line each */}
       {coreValues.length > 0 && (
         <section className='w-full bg-background px-6 pb-14 sm:pb-20'>
-          <h2 className='text-sm sm:text-base font-bold tracking-[0.25em] uppercase text-primary-black/70 text-center mb-10'>
-            Our Core Values
+          <div className='max-w-5xl mx-auto'>
+          <h2 className='text-2xl sm:text-3xl font-semibold tracking-tight text-primary-black mb-10'>
+            Our core values
           </h2>
-          <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12 max-w-5xl mx-auto'>
+          <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-10'>
             {coreValues.map((value: CoreValue & { _id?: string }, idx) => (
               <div
                 key={value._id || value.title}
-                className='flex flex-col items-center text-center px-2'
+                className='border-t border-primary-black/15 pt-6'
               >
-                <div className='flex items-center justify-center w-16 h-16 rounded-full border-2 border-[#c9a86a] text-[#a8854a] mb-4'>
+                <div className='text-brand-gold mb-4'>
                   <svg
                     viewBox='0 0 24 24'
                     fill='none'
@@ -140,20 +143,21 @@ export default function HomeClient({
                     strokeWidth='1.5'
                     strokeLinecap='round'
                     strokeLinejoin='round'
-                    className='w-8 h-8'
+                    className='w-7 h-7'
                     aria-hidden='true'
                   >
                     {VALUE_ICONS[idx % VALUE_ICONS.length]}
                   </svg>
                 </div>
-                <h3 className='text-lg sm:text-xl font-bold text-primary-black leading-snug'>
+                <h3 className='text-lg sm:text-xl font-semibold text-primary-black leading-snug'>
                   {value.title}
                 </h3>
-                <p className='mt-2 text-sm sm:text-base text-primary-black/80 leading-relaxed max-w-xs'>
+                <p className='mt-2 text-base text-primary-black/80 leading-relaxed max-w-xs'>
                   {firstSentence(value.description)}
                 </p>
               </div>
             ))}
+          </div>
           </div>
         </section>
       )}
@@ -167,10 +171,10 @@ export default function HomeClient({
                 key={`gallery-1-${idx}`}
                 className='relative flex-shrink-0 w-[calc(100vw-2rem)] sm:w-[calc((100vw-6rem)/3)]'
               >
-                <div className='relative w-full h-64 sm:h-auto sm:aspect-[4/3] overflow-hidden rounded-lg'>
+                <div className='relative w-full h-64 sm:h-auto sm:aspect-[4/3] overflow-hidden rounded-[4px]'>
                   <Image
                     src={imageSrc}
-                    alt={`Poiema Ministries Gallery ${idx + 1}`}
+                    alt='Poiema Ministries community'
                     fill
                     className='object-cover'
                     loading='lazy'
@@ -186,7 +190,7 @@ export default function HomeClient({
                 aria-hidden='true'
                 className='relative flex-shrink-0 w-[calc(100vw-2rem)] sm:w-[calc((100vw-6rem)/3)]'
               >
-                <div className='relative w-full h-64 sm:h-auto sm:aspect-[4/3] overflow-hidden rounded-lg'>
+                <div className='relative w-full h-64 sm:h-auto sm:aspect-[4/3] overflow-hidden rounded-[4px]'>
                   <Image
                     src={imageSrc}
                     alt=''
@@ -204,23 +208,25 @@ export default function HomeClient({
       </div>
 
       {/* Bottom call to action - times and address stay on Visit */}
-      <section className='flex flex-col items-center w-full bg-secondary px-6 py-14 sm:py-20'>
-        <h2 className='text-2xl sm:text-3xl md:text-4xl font-bold text-primary-black text-center'>
+      <section className='w-full bg-secondary px-6 py-14 sm:py-20'>
+        <div className='max-w-5xl mx-auto flex flex-col sm:flex-row sm:items-center sm:justify-between gap-8'>
+        <h2 className='text-2xl sm:text-3xl md:text-4xl font-semibold tracking-tight text-primary-black'>
           Join us this Sunday
         </h2>
-        <div className='mt-8 flex flex-col sm:flex-row gap-4 w-full sm:w-auto'>
+        <div className='flex flex-col sm:flex-row gap-3 w-full sm:w-auto'>
           <Link
             href='/plan-your-visit'
-            className='inline-flex items-center justify-center min-h-[48px] px-8 rounded-full bg-primary-black text-white text-base font-semibold'
+            className='inline-flex items-center justify-center min-h-[48px] px-7 rounded-[4px] bg-primary-black text-white text-base font-semibold whitespace-nowrap hover:bg-primary-black/85 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-black'
           >
             Plan Your Visit
           </Link>
           <Link
             href='/bulletins'
-            className='inline-flex items-center justify-center min-h-[48px] px-8 rounded-full border-2 border-primary-black text-primary-black text-base font-semibold'
+            className='inline-flex items-center justify-center min-h-[48px] px-7 rounded-[4px] border border-primary-black text-primary-black text-base font-semibold whitespace-nowrap hover:bg-background focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-black'
           >
             This Sunday&apos;s Bulletin
           </Link>
+        </div>
         </div>
       </section>
     </div>

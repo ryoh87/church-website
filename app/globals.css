@@ -7,6 +7,7 @@
   --secondary: #fff3e9;
   --foreground: #171717;
   --primary-black: #3f3c3c;
+  --brand-gold: #8a6d35;
 }
 
 /* Prevent layout shift during font load */
@@ -19,7 +20,13 @@ body {
   --color-primary-black: var(--primary-black);
   --color-secondary: var(--secondary);
   --color-foreground: var(--foreground);
+  --color-brand-gold: var(--brand-gold);
   --font-kaisei-decol: var(--font-kaisei-decol);
+}
+
+html,
+body {
+  overflow-x: clip;
 }
 
 body {
